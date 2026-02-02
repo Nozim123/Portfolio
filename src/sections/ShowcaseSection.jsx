@@ -49,16 +49,14 @@ const AppShowcase = () => {
         <div className="showcaselayout">
           <div ref={rydeRef} className="first-project-wrapper">
             <div className="image-wrapper">
-              <img src="/images/project1.png" alt="Ryde App Interface" />
+              <img src="/images/dononetuz.jpg" alt="Dononet.uz App Interface" />
             </div>
             <div className="text-content">
               <h2>
-                On-Demand Rides Made Simple with a Powerful, User-Friendly App
-                called Ryde
+                A platform called Dononet.uz is a unified view of X, Twitter, Instagram, Telegram, and other platforms <br /> <br /> <a  href="https://www.dononet.uz">Dononet.uz</a>
               </h2>
               <p className="text-white-50 md:text-xl">
-                An app built with React Native, Expo, & TailwindCSS for a fast,
-                user-friendly experience.
+                An app built with Vite, TypeScript, React, & TailwindCSS, shadcn-ui for a fast, responsive, and user-friendly experience.
               </p>
             </div>
           </div>
@@ -67,18 +65,18 @@ const AppShowcase = () => {
             <div className="project" ref={libraryRef}>
               <div className="image-wrapper bg-[#FFEFDB]">
                 <img
-                  src="/images/project2.png"
-                  alt="Library Management Platform"
+                  src="/images/mahallaxizmatlari.jpg"
+                  alt="Job worker is a platform for finding various services"
                 />
               </div>
-              <h2>The Library Management Platform</h2>
+              <h2>This is a full-stack project called Mahlla Services, where users can find services that are convenient for them, such as Electrician, Plumber, Carpenter, Furniture Maker, etc. You can also post ads for extra work or workers <br /> <br /> <a href="https://mahalla-sigma.vercel.app/">Mahalla Xizamtlari</a></h2>
             </div>
 
             <div className="project" ref={ycDirectoryRef}>
               <div className="image-wrapper bg-[#FFE7EB]">
-                <img src="/images/project3.png" alt="YC Directory App" />
+                <img src="/images/Samarkand Mall.jpg" alt="Samarkand Mall" />
               </div>
-              <h2>YC Directory - A Startup Showcase App</h2>
+              <h2>Samarkand Mall is an additional shopping center that combines all the malls in Uzbekistan in one place, all operating in real time.<br /> <br /> <a href="https://samarkand-mall-navigator.vercel.app/">Samarkand Mall</a></h2>
             </div>
           </div>
         </div>

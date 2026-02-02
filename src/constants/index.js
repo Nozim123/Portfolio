@@ -248,18 +248,26 @@ const socialImgs = [
   {
     name: "insta",
     imgPath: "/images/insta.png",
+    URL: "https://www.instagram.com/__nozim_jon__/",
+    alt: "Instagram",
   },
   {
     name: "fb",
     imgPath: "/images/fb.png",
+    URL: "https://www.facebook.com/Nozimjon Ruziyevv/",
+    alt: "Facebook",
   },
   {
     name: "x",
     imgPath: "/images/x.png",
+    URL: "https://www.x.com/NozimZ89397",
+    alt: "X",
   },
   {
     name: "linkedin",
     imgPath: "/images/linkedin.png",
+    URL: "",
+    alt: "LinkedIn",
   },
 ];
 
